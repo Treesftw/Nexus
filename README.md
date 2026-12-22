@@ -25,7 +25,7 @@
 
 ## ✨ At a glance
 
-| | |
+| **Feature** | **What it does** |
 |---|---|
 | 🎮 **One-click play** | Pick a console-style mode, press **PLAY**, done |
 | ⚙️ **Every setting in one place** | Resolution, frame rate, upscaling, picture fixes and more |
