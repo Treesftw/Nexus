@@ -40,13 +40,13 @@
 
 ### 🔄 Two kinds of updates
 
-| | **The graphics pack** | **Nexus itself** |
+| | **The graphics pack** | **The Nexus app** |
 |---|---|---|
-| **How** | “New” badge → click to install | Banner → Download → Restart |
+| **How it works** | A “New” badge appears — click **Install** | A bar appears at the top — **Download**, then **Restart to update** |
 | **Automatic** | Optional toggle | Optional toggle in Settings |
-| **Safety** | Checksum-verified archives kept locally | Signed manifest + checksum + integrity check |
+| **Safety** | Files are checked before installing, and a verified copy is kept on your PC | The download is checked before installing — tampered files are refused |
 
-> Older Nexus copies: replace the exe with the download below **once**. After that, updates happen inside the app.
+> **First time updating?** Download `Nexus.exe` from the latest release and replace your old copy **once**. From then on, updates happen right inside the app.
 
 ---
 
