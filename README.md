@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="icon.png" alt="Nexus icon" width="150">
+  <img src="icon.png" alt="Nexus icon" width="160">
 </p>
 
 <h1 align="center">Nexus</h1>
 
-<p align="center"><em>Nexus is a small launcher that sets up your game, keeps it updated, and backs up your saves — all from one window.</em></p>
+<p align="center"><em>Your game, your settings, your updates — looked after by one tiny launcher.</em></p>
 
 <p align="center">
   <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?style=for-the-badge&color=%23ff5e7a"></a>
@@ -15,76 +15,107 @@
 
 ---
 
-Nexus is a single-file launcher for Windows. It is made for people who already own the game and its graphics pack. You do not need to install anything to use it, and Nexus does not include any game files.
+Nexus is a single-file launcher for players who already have the game and its graphics pack on their PC. It finds your folders, sets everything up, launches the game the way you like it, keeps the pack up to date, backs up your saves, and updates **itself** — no installer, nothing to configure by hand.
 
-## How it works
+No game files are included. You bring your own copy; Nexus just makes it effortless to play.
 
-1. **Set up once.** Nexus finds your game and pack folders for you.
-2. **Press PLAY.** The game starts with the settings you chose.
-3. **Stay updated.** New versions are offered inside the app when they are released.
+## ✨ At a glance
 
-## Playing the game
-
-- You can choose a Series X or a Series S mode before you play.
-- Your saved resolution is always respected, and Nexus never changes it on its own.
-- You can watch the game log while you play, and the app shows how long your session has been running.
-
-## Settings
-
-- You can change the resolution, the frame-rate cap, the streaming budget, and the shader warm-up mode from the app.
-- You can tell Nexus which add-ons you own, so the game recognises your licences.
-- Upscaler, frame-generation, and Reflex choices are made in the game's own menu, and Nexus keeps those choices between sessions.
-
-## Picture and performance
-
-- Three presets let you switch quickly between the best-looking picture and the highest frame rate.
-- You can play in borderless or windowed mode, whichever you prefer.
-- You can turn off the vignette, fix the yellow-green tint, and install optional visual filters if you want them.
-- Button prompts can follow your controller automatically, or you can choose PC, PS5, or Xbox symbols yourself.
-
-## Maintenance and repairs
-
-- The built-in graphics fix makes sure the game uses your high-performance GPU.
-- Verify checks every pack file and downloads anything that is missing or damaged.
-- Repair compares every file with the official build and restores anything that has changed.
-- If a launch fails, Nexus reads the log and tells you what most likely went wrong.
-- You can copy a diagnostic report from the app when you need to ask someone for help.
-
-## Updating the graphics pack
-
-- When a newer pack build is available, a **New** badge appears in the app.
-- Nothing is installed until you choose to install it, and your saves and settings are always kept.
-- You can also install any older published build from the Restore tab if you ever want to roll back.
-- Every pack archive Nexus installs is kept as a verified copy on your PC, so it can be reinstalled later without downloading it again.
-
-## Updating Nexus itself
-
-- Nexus checks this repository for a newer version each time it starts.
-- If a newer version is available, a bar at the top of the window offers you the download, and restarting finishes the update.
-- In Settings, you can turn on automatic launcher updates so Nexus applies new versions at launch without asking.
-- Every launcher download is signed and checked before it is installed, so a tampered file is refused.
-
-> If your copy of Nexus is older than v2.0.0, please download `Nexus.exe` from the latest release and replace your old copy once. After that, future updates will happen inside the app.
-
-## Save backups
-
-- Nexus takes timestamped backups of your saves automatically.
-- You can restore any backup from the list whenever you need to.
-
-## Safety and privacy
-
-- Downloads are checked against their published checksums before Nexus uses them.
-- Nexus never turns off your antivirus, and it never restores a quarantined file for you.
-- If antivirus software blocks a download, Nexus stops before anything is extracted and tells you where to review it.
-
-## Getting started
-
-1. Download `Nexus.exe` from the [latest release](https://github.com/Treesftw/Nexus/releases/latest). That single file is the whole app.
-2. Run it. If Nexus cannot find your game and pack folders, the first-run setup will ask you where they are.
-3. Press **PLAY** and enjoy.
-
-Nexus needs Windows 10 or 11 (64-bit) and your own copy of the game. It also needs the [WebView2 runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2), which already ships with Windows 11 and modern versions of Windows 10. Each release includes a `SHA256SUMS.txt` file so you can verify your download.
+| | |
+|---|---|
+| 🎮 **One-click play** | Pick a console-style mode, press **PLAY**, done |
+| ⚙️ **Every setting in one place** | Resolution, frame rate, upscaling, picture fixes and more |
+| 🔄 **Two kinds of updates** | The graphics pack *and* Nexus itself update from inside the app |
+| 💾 **Automatic save backups** | Timestamped backups you can restore any time |
+| 🧰 **Built-in repairs** | Verify, fix and diagnose problems without touching files yourself |
+| 📴 **Works offline** | The newest stable builds travel inside the exe, ready to install |
 
 ---
 
-<p align="center"><em>Set it up once — then just press PLAY.</em></p>
+## 🎮 Playing
+
+- **Series X / Series S modes** — choose the console-style profile you want; your saved resolution is always respected and never silently rewritten.
+- **One big PLAY button** — launches through the pack's own loader, with the game log live in the app while you play.
+- **Stop button & session timer** — see how long you've been playing, and let Nexus save the session when you finish.
+
+## ⚙️ Settings, without the config files
+
+Everything lives in friendly menus instead of a text file:
+
+- **Resolution** up to 4K, or leave the game's own size alone
+- **Frame rate** — 30, 40, 60, any custom cap, or uncapped
+- **Streaming budget** for texture detail, for cards with less memory
+- **Add-ons you own** — tell Nexus which editions/packs you have licences for
+- **Shader warm-up** — compile everything up front for the smoothest start, only what's needed, or on the fly
+- **Upscalers & frame generation** are handled in the game's own menu, and your choices there are kept between sessions
+
+## 🖼️ Picture & performance
+
+- **Performance presets** — one-click *Quality*, *Balanced* and *Max FPS* looks
+- **Borderless or windowed** display, your choice
+- **Picture fixes** — turn off the vignette, fix the yellow-green tint, and optionally install visual filters (film grain, lens effects, heat haze, colour prompts)
+- **Controller prompts** — Auto, PC, PS5 or Xbox button symbols, following your connected controller
+- **Mouse & keyboard mode** for keyboard players
+
+## 🔧 Maintenance & repairs
+
+- **Graphics fix** — selects your high-performance GPU and configures the shader heap
+- **Verify install** — checks every pack file and re-fetches anything missing or damaged
+- **Repair files** — compares every file against the official build and restores any that differ
+- **Clear shader cache** — a clean rebuild for stubborn stutter (shaders rebuild on next launch)
+- **Last-launch triage** — after a crash or failed start, Nexus reads the log and tells you the likely cause in plain English
+- **Live game log** and a **diagnostic report** you can copy and share when asking for help
+
+## 🔄 Updates — the pack
+
+- A **“New” badge** appears when a newer pack build exists; nothing installs until you click
+- Optional **auto-update on launch** for the pack
+- **Restore tab** — install *any* previously published build over your current one, with its changelog, to roll back or experiment
+- Saves, settings, cache and upscalers are always kept
+- Every installed archive is kept as a **checksum-verified local copy**, so a build can be reinstalled later even if it disappears from the internet
+
+## 🚀 Updates — Nexus itself
+
+Nexus updates *itself* from GitHub Releases, safely:
+
+- At launch it checks a small signed manifest, then verifies the download's **signature, SHA-256 checksum and file integrity** before anything is replaced
+- **Off (default):** a bar at the top of the app offers the update — **Download**, then **Restart to update**
+- **On:** *Settings → Automatic launcher updates* does it all at launch by itself — and politely waits if the game is currently running
+- The swap keeps the old file as a fallback until the new one is proven running
+
+> **Coming from an older copy?** Replace your `Nexus.exe` with the download below **once**. Older copies predate the update system and can't check in by themselves — after that one swap, every future version arrives inside the app.
+
+## 💾 Save backups
+
+- Timestamped save backups, taken automatically around play sessions
+- Restore any backup from a list, with a health/signature check before restoring
+
+## 🛡️ Safe by design
+
+- Downloads are checked against their published **SHA-256 checksums** before use — optional components (upscalers, runtimes, filters) are individually verified and simply skipped if blocked
+- Nexus **never** disables your antivirus, adds exclusions, or restores quarantined files for you
+- If antivirus software blocks a download, the app stops *before* extracting anything and points you to Windows Security → Protection history, so the decision stays yours
+- Builds carry the two newest stable pack releases **inside the exe**, so first-time setup works even with no internet
+
+## 📍 Portable & tidy
+
+- **Single exe, nothing to install** — no Rust, no SDK, no extras needed to run (just the WebView2 runtime that ships with Windows 11)
+- Paths are detected automatically, stored per-user, and can be changed in *Settings → Paths* — or moved as a whole folder, saves and settings included
+- Optional **NEXUS_PACK / NEXUS_GAME** environment overrides for unusual setups
+- **Start with Windows**, **start minimised to tray**, and **on-close** behaviour (Ask / Tray / Quit) are all yours to choose
+
+---
+
+## 📥 Getting started
+
+1. Download **`Nexus.exe`** from the [latest release](https://github.com/Treesftw/Nexus/releases/latest) — that's the whole app
+2. Run it. If your game and pack folders can't be found, a first-run setup asks where they are (or downloads a fresh pack from its official release and points it at your game, fetching the needed runtimes/upscalers for you)
+3. Press **PLAY**
+
+**Requirements:** Windows 10/11 (64-bit) and your own copy of the game. The [WebView2 runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2) is needed to run the window — it already ships with Windows 11 and modern Windows 10.
+
+**Verify your download:** every release ships with `SHA256SUMS.txt` beside the exe, so you can confirm you received exactly the published file.
+
+---
+
+<p align="center"><em>Nexus — set it up once, then just press PLAY.</em></p>
