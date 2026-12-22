@@ -7,7 +7,7 @@
 <p align="center"><em>Your game, your settings, and your updates, all looked after by one tiny launcher.</em></p>
 
 <p align="center">
-  <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?v=13&amp;style=for-the-badge&amp;color=EE3E8C&amp;logo=github&amp;logoColor=white" height="34"></a>
+  <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?v=14&amp;style=for-the-badge&amp;color=EE3E8C&amp;logo=github&amp;logoColor=white" height="34"></a>
   <br>
   <img alt="Platform: Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-2F80ED?style=for-the-badge" height="24">
   &nbsp;
@@ -30,18 +30,18 @@
 
 | | |
 |---|---|
-| 🎮 **One-click play** | Pick a console-style mode, press **PLAY**, done |
+| 🎮 **One-click play** | Press **PLAY**, done |
 | ⚙️ **Every setting in one place** | Resolution, frame rate, upscaling, picture fixes and more |
 | 🔄 **Two kinds of updates** | The graphics pack *and* Nexus itself update from inside the app |
 | 💾 **Automatic save backups** | Timestamped backups you can restore any time |
 | 🧰 **Built-in repairs** | Verify, fix and diagnose problems without touching files yourself |
-| 📴 **Works offline** | The newest stable builds travel inside the exe, ready to install |
+| 📴 **Works offline** | The Nexus engine travels inside the exe, ready to install |
 
 ---
 
 ## 🎮 Playing
 
-- **Series X and Series S modes** keep your saved resolution, so it is never changed for you.
+- **One default setup** (PS5 Pro preset) always applies, and your saved resolution is never changed for you.
 - **One big PLAY button** starts the game through the pack, and the live log stays visible in the app.
 - **Stop button and session timer** show how long you have played, and Nexus saves your session when you finish.
 
@@ -99,7 +99,7 @@
 - Downloads are checked against their published checksums, and blocked optional files are simply skipped.
 - Nexus never disables your antivirus, and it never restores quarantined files for you.
 - If a download is blocked, Nexus stops before extracting anything and points you to Windows Security.
-- The two newest stable builds travel inside the exe, so first-time setup works offline.
+- The Nexus engine travels inside the exe, so first-time setup works offline.
 
 ## 📍 Portable & tidy
 
