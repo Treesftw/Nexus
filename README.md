@@ -79,8 +79,8 @@
 ## 🚀 Updating Nexus itself
 
 - At launch, Nexus checks for a new version and verifies its signature and checksum before replacing anything.
-- With automatic updates off, a bar at the top offers **Download**, then **Restart to update**.
-- With it on in Settings, Nexus applies updates itself at launch and waits while the game is running.
+- With automatic updates off, a bar at the top offers **Download**. You will see the download progress underneath it, and Nexus restarts itself as soon as the download finishes.
+- With it on in Settings, Nexus downloads and applies updates itself at launch. If the game is running, it waits and leaves the Restart button for you instead.
 - The old file is kept as a fallback until the new one runs.
 
 > **Coming from an older copy?** Replace your `Nexus.exe` with the download below **once**. After that, updates arrive inside the app.
