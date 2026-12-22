@@ -7,7 +7,7 @@
 <p align="center"><em>Your game, your settings, and your updates, all looked after by one tiny launcher.</em></p>
 
 <p align="center">
-  <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?v=20&amp;style=for-the-badge&amp;color=EE3E8C&amp;logo=github&amp;logoColor=white" height="34"></a>
+  <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?v=21&amp;style=for-the-badge&amp;color=EE3E8C&amp;logo=github&amp;logoColor=white" height="34"></a>
   <br>
   <img alt="Platform: Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-2F80ED?style=for-the-badge" height="24">
   &nbsp;
@@ -84,8 +84,8 @@
 - Nexus checks for a new version when it starts, when its window gets focus, and then every minute while it stays open. It verifies the signature and checksum before replacing anything.
 - After an update installs, Nexus shows what changed in a popup window. You can turn those popups off in Settings, or with the switch inside the popup.
 - The Updates page pulls its changelog and recent release list from this GitHub repository.
-- With automatic updates off, a bar at the top offers **Download**. You will see the download progress underneath it, and Nexus restarts itself as soon as the download finishes.
-- With it on in Settings, Nexus downloads and applies updates itself at launch. If the game is running, it waits and leaves the Restart button for you instead.
+- With automatic updates off, the Updates page offers **Download** with a progress readout, and Nexus restarts itself as soon as the download finishes.
+- With automatic updates on, Nexus downloads and applies updates itself at launch. If the game is running, it waits and leaves the Restart button for you instead.
 - The old file is kept as a fallback until the new one runs.
 
 > **Coming from an older copy?** Replace your `Nexus.exe` with the download below **once**. After that, updates arrive inside the app.
