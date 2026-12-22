@@ -60,7 +60,7 @@
 - You can play in borderless or windowed mode, whichever you prefer.
 - You can turn off the vignette, fix the yellow-green tint, and install optional visual filters.
 - Button prompts can follow your controller, or you can pick PC, PS5, or Xbox symbols.
-- Keyboard players can turn on mouse and keyboard mode.
+- Keyboard players can turn on mouse and keyboard mode. Nexus installs TrueKeys for this, and choosing controller-only removes it again.
 
 ## 🔧 Maintenance & repairs
 
@@ -96,6 +96,7 @@
 ## 🛡️ Safe by design
 
 - Downloads are checked against their published checksums, and blocked optional files are simply skipped.
+- TrueKeys is included under the GPL-3.0 licence, and its licence text is stored with its files. Its source is available at github.com/FiveNine/truekeys.
 - Nexus never disables your antivirus, and it never restores quarantined files for you.
 - If a download is blocked, Nexus stops before extracting anything and points you to Windows Security.
 - The two newest stable builds travel inside the exe, so first-time setup works offline.
