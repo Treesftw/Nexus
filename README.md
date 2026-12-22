@@ -7,10 +7,13 @@
 <p align="center"><em>Your game, your settings, and your updates, all looked after by one tiny launcher.</em></p>
 
 <p align="center">
-  <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?v=2&style=for-the-badge&color=%23ff5e7a"></a>
-  <img alt="Platform: Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-2b7de9?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Single file, no installer" src="https://img.shields.io/badge/Single%20EXE-No%20installer-36b37e?style=for-the-badge">
-  <img alt="Signed and verified updates" src="https://img.shields.io/badge/Updates-Signed%20%26%20verified-f2a93b?style=for-the-badge">
+  <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?v=3&amp;style=for-the-badge&amp;color=EE3E8C&amp;logo=github&amp;logoColor=white" height="34"></a>
+  <br>
+  <img alt="Platform: Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-2F80ED?style=for-the-badge" height="24">
+  &nbsp;
+  <img alt="Single file, no installer" src="https://img.shields.io/badge/Single%20EXE-No%20installer-12A594?style=for-the-badge" height="24">
+  &nbsp;
+  <img alt="Signed and verified updates" src="https://img.shields.io/badge/Updates-Signed%20%26%20verified-C77D1F?style=for-the-badge" height="24">
 </p>
 
 ---
