@@ -7,7 +7,7 @@
 <p align="center"><em>Your setup, your settings, and your updates, all looked after by one tiny launcher.</em></p>
 
 <p align="center">
-  <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?v=22&amp;style=for-the-badge&amp;color=EE3E8C&amp;logo=github&amp;logoColor=white" height="34"></a>
+  <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?v=23&amp;style=for-the-badge&amp;color=EE3E8C&amp;logo=github&amp;logoColor=white" height="34"></a>
   <br>
   <img alt="Platform: Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-2F80ED?style=for-the-badge" height="24">
   &nbsp;
@@ -31,7 +31,7 @@
 | | |
 |---|---|
 | ▶️ **One-click start** | Press **PLAY**, done |
-| ⚙️ **Every setting in one place** | Resolution, frame rate, upscaling, picture fixes and more |
+| ⚙️ **Every setting in one place** | Resolution, frame rate, upscaling and more |
 | 🔄 **Two kinds of updates** | The graphics pack *and* Nexus itself update from inside the app |
 | 💾 **Automatic data backups** | Timestamped backups you can restore any time |
 | 🧰 **Built-in repairs** | Verify, fix and diagnose problems without touching files yourself |
@@ -58,7 +58,6 @@
 
 - You can switch between Quality, Balanced, and Max FPS presets with one click.
 - You can run it in borderless or windowed mode, whichever you prefer.
-- You can turn off the vignette, fix the yellow-green tint, and install optional visual filters.
 - Button prompts can follow your controller, or you can pick PC or controller symbols.
 - Keyboard users can turn on mouse and keyboard mode.
 
