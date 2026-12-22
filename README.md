@@ -7,7 +7,7 @@
 <p align="center"><em>Your setup, your settings, and your updates, all looked after by one tiny launcher.</em></p>
 
 <p align="center">
-  <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?v=33&amp;style=for-the-badge&amp;color=EE3E8C&amp;logo=github&amp;logoColor=white" height="34"></a>
+  <a href="https://github.com/Treesftw/Nexus/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Treesftw/Nexus?v=34&amp;style=for-the-badge&amp;color=EE3E8C&amp;logo=github&amp;logoColor=white" height="34"></a>
   <br>
   <img alt="Platform: Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-2F80ED?style=for-the-badge" height="24">
   &nbsp;
@@ -59,7 +59,7 @@
 - You can switch between Quality, Balanced, and Max FPS presets with one click.
 - You can run it in borderless or windowed mode, whichever you prefer.
 - Button prompts can follow your controller, or you can pick PC or controller symbols.
-- Keyboard users can turn on mouse and keyboard mode.
+- Keyboard users can turn on mouse and keyboard mode with [JF PC Native Controls](https://git.gtahub.st/jfmmm/jf-pc-native-controls) (GPL-3.0-or-later).
 
 ## 🔧 Maintenance & repairs
 
