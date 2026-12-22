@@ -15,9 +15,13 @@
 
 ---
 
-Nexus is a single-file launcher for players who already have the game. It sets everything up, keeps the pack current, backs up your saves, and updates itself. There is no installer, and there is nothing to configure by hand.
+<p align="center">
+  Nexus is a single-file launcher for players who already have the game.<br>
+  It sets everything up, keeps the pack current, backs up your saves, and updates itself.<br>
+  <strong>No installer, and nothing to configure by hand.</strong>
+</p>
 
-No game files are included, so you will need your own copy of the game.
+<p align="center"><em>No game files are included, so you will need your own copy of the game.</em></p>
 
 ## ✨ At a glance
 
